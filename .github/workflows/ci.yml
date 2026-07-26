@@ -15,6 +15,8 @@ jobs:
     strategy:
       matrix:
         include:
+          - elixir: "1.18.4"
+            otp: "26.2"
           - elixir: "1.20.2"
             otp: "27.2"
           - elixir: "1.20.2"

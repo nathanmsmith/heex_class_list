@@ -8,7 +8,7 @@ defmodule HeexClassList.MixProject do
     [
       app: :heex_class_list,
       version: @version,
-      elixir: "~> 1.20",
+      elixir: "~> 1.18",
       start_permanent: Mix.env() == :prod,
       deps: deps(),
       description: description(),
